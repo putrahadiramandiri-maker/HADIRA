@@ -1,0 +1,51 @@
+/* Industrial theme: dark navy, steel gray, rust accents */
+:root{
+  --navy:#032b3b;
+  --navy-dark:#021f29;
+  --steel:#63707a;
+  --accent:#b86b2f;
+  --bg:#0b1b22;
+  --panel:#0f262c;
+  --text:#dfe8ea;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, Roboto, Arial, sans-serif;background:linear-gradient(180deg,var(--bg),#071216);color:var(--text)}
+.topnav{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;background:linear-gradient(90deg,var(--navy),var(--navy-dark));box-shadow:0 6px 18px rgba(0,0,0,.5);z-index:20}
+.topnav .brand{font-weight:800;letter-spacing:1px;color:var(--accent)}
+.topnav nav button{margin:0 8px;background:transparent;border:0;color:var(--text);cursor:pointer;padding:6px 10px;border-radius:6px}
+.topnav .contact a{color:#a8e3ff;text-decoration:none}
+
+.hero{padding:48px;text-align:center}
+.hero h1{font-size:28px;margin:6px 0;color:var(--text)}
+.slogan{color:var(--steel);margin-bottom:18px}
+.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;margin-right:8px}
+.btn-outline{border:1px solid #2b8aa0;color:#9fe6ff;padding:9px 12px;border-radius:8px;text-decoration:none}
+
+.products{padding:28px}
+.products .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#071b1f,#0a2a30);border-radius:10px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.6)}
+.card img{width:100%;height:160px;object-fit:cover;display:block}
+.card-body{padding:12px}
+.card-body h3{margin:6px 0}
+.price{color:var(--accent);font-weight:700}
+
+.gallery{padding:28px;background:linear-gradient(180deg,#04131a,#071a1e)}
+.upload-row{text-align:center;margin-bottom:12px}
+.upload-btn{background:linear-gradient(90deg,#1b3b44,#133b3f);color:var(--text);padding:10px 14px;border-radius:8px;cursor:pointer;display:inline-block}
+.upload-btn input{display:none}
+
+.grid-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.galimg{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+.contact-page{padding:28px}
+
+.floating-cart{position:fixed;right:20px;bottom:20px;width:300px;background:linear-gradient(180deg,#062127,#0b2f36);padding:12px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.floating-cart h4{margin:0 0 8px 0}
+.cart-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.04)}
+.del{background:transparent;border:0;color:#ffb3a0;cursor:pointer}
+
+.site-footer{margin-top:36px;padding:18px 28px;background:linear-gradient(90deg,#041a21,#062227);display:flex;justify-content:space-between;align-items:center;color:var(--text)}
+.logo-txt{font-weight:800;color:var(--accent)}
+
+.toasts{position:fixed;left:20px;top:80px;z-index:999}
+.toast{background:#08333b;padding:10px 12px;border-radius:8px;margin-bottom:8px;box-shadow:0 6px 18px rgba(0,0,0,.5);transition:opacity .4s}
